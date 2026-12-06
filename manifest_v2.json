@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "979871424050",
+    "restype": "watchface",
+    "name": "楚子航9p（动态）",
+    "description": "#龙族#路明非#夏弥  \n自己做的 感觉还行\n第一次做\n做了挺久\n要感觉还行给我打点钱\n穷学生还没买10p 10p不知道是不是适配 不过应该适配 屏幕反正都一样 反正9p可以",
+    "preview": [
+      "media/5d754858-59c7-4940-90aa-e90266d61f19.png"
+    ],
+    "icon": "media/b_926947f90598ecff648b2961484c4e0b.jpg",
+    "cover": "media/5d754858-59c7-4940-90aa-e90266d61f19-ezgif.com-resize.png",
+    "author": [
+      {
+        "name": "266",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/楚子航-V10-202612061243.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/楚子航-V10-202612061243.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
